@@ -59,7 +59,7 @@
 3. **Sequence Construction (`make_series`):** Subsamples tracks per genre, computes yearly means, interpolates missing years into `(17, 3)` matrices, and applies a sliding window (`stride=1`).
 4. **Model Architectures:** Shared backbone across `SimpleRNN`, `LSTM`, and `GRU`: recurrent layer (`hidden_size=32`) → final hidden state → `Dropout(0.2)` → `Dense(16, ReLU)` → `Dense(n_classes)` trained with `CrossEntropyLoss`.
 
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
+<p align="right"><a href="#readme-top"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/top-dark.svg"><img src=".github/assets/top-light.svg" width="26" height="26" alt="Back to top"></picture></a></p>
 
 ### Built With
 
@@ -70,7 +70,7 @@
 * [![scikit-learn][Sklearn-shield]][Sklearn-url]
 * [![Jupyter][Jupyter-shield]][Jupyter-url]
 
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
+<p align="right"><a href="#readme-top"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/top-dark.svg"><img src=".github/assets/top-light.svg" width="26" height="26" alt="Back to top"></picture></a></p>
 
 ## Getting Started
 
@@ -93,7 +93,7 @@
    pip install -r requirements.txt
    ```
 
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
+<p align="right"><a href="#readme-top"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/top-dark.svg"><img src=".github/assets/top-light.svg" width="26" height="26" alt="Back to top"></picture></a></p>
 
 ## Usage
 
@@ -103,7 +103,7 @@ Open and run `rnn_spotify_genre_trend.ipynb` in Jupyter or VS Code:
 jupyter notebook rnn_spotify_genre_trend.ipynb
 ```
 
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
+<p align="right"><a href="#readme-top"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/top-dark.svg"><img src=".github/assets/top-light.svg" width="26" height="26" alt="Back to top"></picture></a></p>
 
 ## Results
 
@@ -119,7 +119,7 @@ Test-set accuracy across 6 genres (random chance baseline = 16.7%):
 
 All three recurrent models outperform the flattened Logistic Regression baseline, with **GRU** achieving the highest accuracy.
 
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
+<p align="right"><a href="#readme-top"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/top-dark.svg"><img src=".github/assets/top-light.svg" width="26" height="26" alt="Back to top"></picture></a></p>
 
 ## Roadmap
 
@@ -130,7 +130,7 @@ All three recurrent models outperform the flattened Logistic Regression baseline
 
 See the [open issues](https://github.com/khgngx/Spotify-Lab--RNN/issues) for a full list of proposed features and known issues.
 
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
+<p align="right"><a href="#readme-top"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/top-dark.svg"><img src=".github/assets/top-light.svg" width="26" height="26" alt="Back to top"></picture></a></p>
 
 ## Contributing
 
@@ -143,13 +143,13 @@ Contributions are welcome!
 5. Open a Pull Request
 
 
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
+<p align="right"><a href="#readme-top"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/top-dark.svg"><img src=".github/assets/top-light.svg" width="26" height="26" alt="Back to top"></picture></a></p>
 
 ## License
 
 No explicit license file is currently included in this repository. Contact the author for usage permissions.
 
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
+<p align="right"><a href="#readme-top"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/top-dark.svg"><img src=".github/assets/top-light.svg" width="26" height="26" alt="Back to top"></picture></a></p>
 
 ## Contact
 
@@ -157,7 +157,7 @@ Nguyen Van Khang - [@khgngx](https://github.com/khgngx)
 
 Project Link: [https://github.com/khgngx/Spotify-Lab--RNN](https://github.com/khgngx/Spotify-Lab--RNN)
 
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
+<p align="right"><a href="#readme-top"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/top-dark.svg"><img src=".github/assets/top-light.svg" width="26" height="26" alt="Back to top"></picture></a></p>
 
 ## Collaborators
 
@@ -165,14 +165,14 @@ Project Link: [https://github.com/khgngx/Spotify-Lab--RNN](https://github.com/kh
   <a href="https://github.com/khgngx"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/khgngx-dark.png"><img src=".github/assets/khgngx-light.png" width="140" alt="Khang (@khgngx)"></picture></a>&nbsp;&nbsp;&nbsp;<a href="https://antigravity.google/"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/anti-dark.png"><img src=".github/assets/anti-light.png" width="140" alt="Anti (Antigravity)"></picture></a>&nbsp;&nbsp;&nbsp;<a href="https://claude.ai/"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/claude-dark.png"><img src=".github/assets/claude-light.png" width="140" alt="Claude (Claude Code)"></picture></a>
 </p>
 
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
+<p align="right"><a href="#readme-top"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/top-dark.svg"><img src=".github/assets/top-light.svg" width="26" height="26" alt="Back to top"></picture></a></p>
 
 ## Acknowledgments
 
 * [PyTorch](https://pytorch.org/)
 * [Best-README-Template](https://github.com/othneildrew/Best-README-Template)
 
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
+<p align="right"><a href="#readme-top"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/top-dark.svg"><img src=".github/assets/top-light.svg" width="26" height="26" alt="Back to top"></picture></a></p>
 
 [forks-shield]: https://img.shields.io/github/forks/khgngx/Spotify-Lab--RNN.svg?style=for-the-badge
 [forks-url]: https://github.com/khgngx/Spotify-Lab--RNN/network/members
